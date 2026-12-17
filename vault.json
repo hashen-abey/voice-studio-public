@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "version": "202612171357-8aea6eca",
+  "kdf": "PBKDF2-SHA256",
+  "iter": 600000,
+  "salt": "Df5sFQjXtCiFdvz3s3W0fQ==",
+  "iv": "m/TjJhsy49eYyXyR",
+  "bytes": 485215
+}
