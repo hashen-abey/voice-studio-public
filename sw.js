@@ -1,7 +1,7 @@
 // Voice Studio service worker.
 // - ./app/* is served only from the decrypted cache written by the sign-in page.
 // - The sign-in shell (index, manifest, icons) is cached for offline use.
-const VERSION = '202612171458-72980570';
+const VERSION = '202612171532-a3a8daf6';
 const SHELL = 'vs-shell-' + VERSION;
 const SHELL_FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
